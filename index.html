@@ -3,41 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pesquise filmes .com</title>
+    <title>PesquiseFilmes.com</title>
 
+    <!-- Chama o arquivo de CSS para aplicar estilos -->
     <link rel="stylesheet" href="styles.css">
 
+    <!-- Essas duas linhas instruem o navegador a estabelecer uma conexão prévia com os servidores do Google Fonts (fonts.googleapis.com e fonts.gstatic.com).
+     Isso agiliza o processo de download das fontes,
+     pois a conexão já está pronta quando a fonte é solicitada, melhorando o tempo de carregamento. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Essa linha baixa a folha de estilo da fonte "Roboto" diretamente do Google Fonts. É o que permite que o texto da sua página seja exibido com essa fonte específica,
+     em diferentes variações (como peso e estilo, por exemplo, de 100 a 900, itálico, etc.). -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Essa linha carrega a folha de estilo do Font Awesome. Essa biblioteca é essencial para usar ícones escaláveis
+     (como o ícone de prêmio fas fa-award no seu código) sem precisar de imagens. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <!-- Essa meta tag é fundamental para a responsividade. Ela diz ao navegador para ajustar a largura da página à largura da tela do dispositivo
+     e define um nível de zoom inicial de 1.0. Isso garante que sua página não seja exibida como uma versão minúscula de desktop em dispositivos móveis. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
 </head>
 <body>
     <div class="wrapper">
+
+        <!-- Começo Logo -->
         <div class="logo">
             <div class="container">
                 <p>PesquiseFilmes<span>.com</span></p>
-            </div>
+            </div>  
         </div>
+        <!-- Fim Logo -->
+
+        <!-- Começo Pesquisa de filmes -->
         <div class="search-container">
             <div class="search-element">
+
+                
                 <h3>Pesquise o filme: </h3>
                 <input type="text" class="form-control" placeholder="Pesquise o título de um filme..." id="movie-search-box" onkeyup="findMovies()" onclick="findMovies()">
                  <div class="search-list" id="search-list">
                 </div>
             </div>
         </div>
+        <!-- Fim pesquisa de filmes -->
+
+        <!-- Começo Filme clicado -->
         <div class="container">
             <div class="result-container">
                 <div class="result-grid" id="result-grid">
                 </div>
             </div>
         </div>
+        <!-- Fim do Filme clicado -->
+
     </div>
+
+    <!-- Arquivo JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>

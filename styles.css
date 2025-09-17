@@ -1,6 +1,8 @@
+/* Importa a fonte 'Roboto' do Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 
 
+/* Variáveis CSS para definir cores do tema */
 :root{
     --md-dark-color: #1d1d1d;
     --dark-color: #171717;
@@ -8,6 +10,7 @@
     --yellow-color: #d4aa11;
 }
 
+/* Reseta o preenchimento e a margem padrão dos elementos e usa 'box-sizing' para o layout */
 *{
     padding: 0;
     margin: 0;
@@ -20,26 +23,31 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
+/* Remove o sublinhado dos links */
 a{
     text-decoration: none;
 }
 
+/* Estilo padrão para imagens */
 img{
     width: 100%;
     display: block;
 }
 
+/* Estilo do contêiner principal */
 .wrapper{
     min-height: 100vh;
     background-color: var(--dark-color);
 }
 
+/* Contêiner para alinhar o conteúdo no centro da página */
 .wrapper .container{
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
 }
 
+/* Estilização da seção de pesquisa */
 .search-container{
     background-color: var(--md-dark-color);
     height: 180px;
@@ -48,6 +56,7 @@ img{
     justify-content: center;
 }
 
+/* Estilização do logotipo */
 .logo{
     padding: 1rem 0;
     border-color: 1px solid var(--light-dark-color);
@@ -63,6 +72,7 @@ img{
     color: var(--yellow-color);
 }
 
+/* Estilização dos elementos da busca */
 .search-element{
     display: flex;
     align-items: stretch;
@@ -80,6 +90,7 @@ img{
     margin-bottom: 1.5rem;
 }
 
+/* Estilização do campo de entrada de texto */
 .search-element .form-control{
     padding: 1rem 2rem;
     font-size: 1.4rem;
@@ -91,15 +102,17 @@ img{
     width: 350px;
 }
 
+/* Estilização da lista de resultados da pesquisa */
 .search-list{
     position: absolute;
     right: 0;
     top: 100%;
     max-height: 500px;
-    overflow-y: scroll;
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical quando o conteúdo excede a altura máxima */
     z-index: 10;
 }
 
+/* Estilo de cada item individual da lista de resultados */
 .search-list .search-list-item{
     background-color: var(--light-dark-color);
     padding: 0.5rem;
@@ -110,6 +123,7 @@ img{
     transition: background-color 200ms ease;
 }
 
+/* Efeito de hover para os itens da lista */
 .search-list .search-list-item:Hover{
     background-color: #1f1f1f;
 }
@@ -119,11 +133,13 @@ img{
     align-items: center;
 }
 
+/* Estilo para a imagem em miniatura do filme */
 .search-item-thumbnail img{
     width: 40px;
     margin-right: 1rem;
 }
 
+/* Estilo para as informações de título e ano do filme */
 .search-item-info h3{
     font-weight: 600;
     font-size: 1rem;
@@ -137,6 +153,7 @@ img{
 }
 
 
+/* Estilização da barra de rolagem para navegadores baseados em WebKit (Chrome, Safari, etc.) */
 .search-list::-webkit-scrollbar{
     width: 8px;
 }
@@ -152,31 +169,37 @@ img{
 }
 
 
+/* Classe utilitária para esconder a lista de pesquisa */
 .hide-search-list{
     display: none;
 }
 
+/* Estilização do contêiner de resultados */
 .result-container{
     padding: 3rem 0;
 }
 
+/* Estilização do pôster do filme */
 .movie-poster img{
     max-width: 300px;
     margin: 0 auto;
     border: 4px solid #ffffff;
 }
 
+/* Estilização das informações do filme */
 .movie-info{
     text-align: center;
     color: #ffffff;
     padding-top: 3rem;
 }
 
+/* Estilo do título do filme */
 .movie-title{
     font-size: 2rem;
     color: var(--yellow-color);
 }
 
+/* Estilo para a lista de informações diversas (ano, classificação, etc.) */
 .movie-misc-info{
     list-style-type: none;
     display: flex;
@@ -185,6 +208,7 @@ img{
     padding: 1rem;
 }
 
+/* Estilos individuais para os diferentes campos de informação */
 .movie-info .year{
     font-weight: 500;
 }
@@ -235,6 +259,8 @@ img{
 }
 
 
+/* Media queries para garantir a responsividade em diferentes tamanhos de tela */
+/* Estilos para telas menores que 450px */
 @media(max-width: 450px){
     .logo p{
         font-size: 1.4rem;
@@ -263,7 +289,7 @@ img{
     }
 }
 
-
+/* Estilos para telas maiores que 800px */
 @media(min-width: 800px){
     .search-element{
         flex-direction: row;
